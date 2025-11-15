@@ -1,0 +1,42 @@
+@inherits LayoutComponentBase
+
+<div class="min-h-screen flex flex-col bg-slate-950 text-slate-100">
+    <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-indigo-500 text-sm font-bold">
+                    PoC
+                </span>
+                <div class="flex flex-col leading-tight">
+                    <span class="font-semibold text-sm">poc-.net-blazor-tailwind</span>
+                    <span class="text-xs text-slate-400">.NET + Blazor Server + Tailwind</span>
+                </div>
+            </div>
+
+            <nav class="flex gap-2 text-sm">
+                <NavLink href="/" Match="NavLinkMatch.All"
+                         class="px-3 py-1.5 rounded-lg hover:bg-slate-800 text-slate-300"
+                         ActiveClass="bg-indigo-500 text-white">
+                    Home
+                </NavLink>
+
+                <NavLink href="/about"
+                         class="px-3 py-1.5 rounded-lg hover:bg-slate-800 text-slate-300"
+                         ActiveClass="bg-indigo-500 text-white">
+                    About
+                </NavLink>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-1">
+        @Body
+    </main>
+
+    <footer class="border-t border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 py-4 text-xs text-slate-400 flex justify-between">
+            <span>© @DateTime.Now.Year poc-.net-blazor-tailwind</span>
+            <span>PoC .NET + Blazor + Tailwind</span>
+        </div>
+    </footer>
+</div>

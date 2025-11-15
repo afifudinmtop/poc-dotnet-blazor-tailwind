@@ -1,0 +1,51 @@
+@page "/about"
+
+<section class="max-w-3xl mx-auto px-4 py-16 md:py-20">
+    <div class="mb-8">
+        <p class="text-xs font-semibold tracking-[0.2em] text-indigo-400 mb-3 uppercase">
+            About Us
+        </p>
+        <h1 class="text-3xl font-bold mb-3">
+            Proof of Concept untuk Ekosistem Microsoft
+        </h1>
+        <p class="text-slate-300 text-sm md:text-base">
+            Ini adalah halaman <span class="font-semibold">About Us</span> sederhana yang
+            menjelaskan tujuan PoC: ngetes seberapa nyaman workflow pengembangan aplikasi web
+            dengan stack full Microsoft, tapi tetap modern secara UI berkat Tailwind.
+        </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-6 mb-10">
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+            <h2 class="text-sm font-semibold mb-2 text-slate-100">Tujuan PoC</h2>
+            <p class="text-xs md:text-sm text-slate-300">
+                Memberikan gambaran bagaimana struktur project Blazor Server,
+                integrasi Tailwind via CDN, serta deployment menggunakan Docker
+                dan docker-compose tanpa setup yang ribet.
+            </p>
+        </div>
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-5">
+            <h2 class="text-sm font-semibold mb-2 text-slate-100">Scope</h2>
+            <p class="text-xs md:text-sm text-slate-300">
+                Hanya satu landing page dan satu halaman About, tapi sudah cukup
+                sebagai starting point jika nanti mau ditambah CRUD, autentikasi,
+                atau integrasi database SQL Server.
+            </p>
+        </div>
+    </div>
+
+    <div class="rounded-2xl border border-indigo-500/40 bg-slate-900/60 p-5">
+        <h2 class="text-sm font-semibold mb-2 text-slate-100">
+            Next Step
+        </h2>
+        <p class="text-xs md:text-sm text-slate-300 mb-3">
+            Dari PoC ini, kamu bisa lanjut:
+        </p>
+        <ul class="list-disc list-inside text-xs md:text-sm text-slate-300 space-y-1">
+            <li>Tambah modul CRUD (misalnya Todo, Customer, dsb.)</li>
+            <li>Integrasi dengan SQL Server (EF Core atau Dapper)</li>
+            <li>Tambah autentikasi (Identity / JWT / SSO)</li>
+            <li>Automate build & deploy via CI/CD</li>
+        </ul>
+    </div>
+</section>

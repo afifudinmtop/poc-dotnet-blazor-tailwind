@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  web:
+    container_name: poc-dotnet-blazor-tailwind
+    image: poc-dotnet-blazor-tailwind:latest
+    build: .
+    ports:
+      - "8080:8080"
+    restart: unless-stopped

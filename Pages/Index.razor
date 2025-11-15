@@ -1,0 +1,67 @@
+@page "/"
+
+<section class="max-w-5xl mx-auto px-4 py-16 md:py-24">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <p class="text-xs font-semibold tracking-[0.2em] text-indigo-400 mb-3 uppercase">
+                PoC .NET · Blazor · Tailwind
+            </p>
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">
+                Satu Landing Page Sederhana
+                <span class="text-indigo-400">Untuk Proof of Concept</span>
+            </h1>
+            <p class="text-slate-300 mb-6 text-sm md:text-base">
+                Project ini cuma demo ringan untuk ngetes ekosistem full Microsoft:
+                Blazor Server sebagai frontend+backend, Tailwind dari CDN untuk styling,
+                dan siap dijalankan di Docker.
+            </p>
+
+            <div class="flex flex-wrap gap-3">
+                <a href="/about"
+                   class="inline-flex items-center px-4 py-2 rounded-lg bg-indigo-500 hover:bg-indigo-600 text-white text-sm font-medium">
+                    Lihat About Us
+                </a>
+                <a href="https://learn.microsoft.com/aspnet/core/blazor/"
+                   target="_blank"
+                   class="inline-flex items-center px-4 py-2 rounded-lg border border-slate-700 hover:border-slate-500 text-slate-200 text-sm">
+                    Dokumentasi Blazor
+                </a>
+            </div>
+        </div>
+
+        <div class="rounded-2xl border border-slate-800 bg-slate-900/40 p-4 md:p-6">
+            <h2 class="text-sm font-semibold mb-4 text-slate-200">
+                Stack Singkat
+            </h2>
+            <ul class="space-y-3 text-sm text-slate-300">
+                <li class="flex items-start gap-2">
+                    <span class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></span>
+                    <div>
+                        <span class="font-semibold">Blazor Server</span>
+                        <div class="text-slate-400 text-xs">
+                            Rendering interaktif di server, koneksi SignalR ke browser.
+                        </div>
+                    </div>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></span>
+                    <div>
+                        <span class="font-semibold">Tailwind CSS CDN</span>
+                        <div class="text-slate-400 text-xs">
+                            Utility-first CSS langsung dari CDN tanpa build pipeline dulu.
+                        </div>
+                    </div>
+                </li>
+                <li class="flex items-start gap-2">
+                    <span class="mt-1 h-2 w-2 rounded-full bg-indigo-400"></span>
+                    <div>
+                        <span class="font-semibold">Docker & docker-compose</span>
+                        <div class="text-slate-400 text-xs">
+                            Satu perintah untuk build & run, siap jadi PoC containerized.
+                        </div>
+                    </div>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,20 @@
+@using PocDotNetBlazorTailwind.Shared
+
+<Router AppAssembly="@typeof(App).Assembly">
+    <Found Context="routeData">
+        <RouteView RouteData="@routeData" DefaultLayout="@typeof(MainLayout)" />
+    </Found>
+    <NotFound>
+        <LayoutView Layout="@typeof(MainLayout)">
+            <div class="max-w-3xl mx-auto px-4 py-16 text-center">
+                <h1 class="text-3xl font-bold mb-4">404 - Page not found</h1>
+                <p class="text-slate-400 mb-6">
+                    Halaman yang kamu cari tidak ditemukan.
+                </p>
+                <a href="/" class="inline-flex items-center px-4 py-2 rounded-lg bg-indigo-500 hover:bg-indigo-600 text-white text-sm font-medium">
+                    Kembali ke Home
+                </a>
+            </div>
+        </LayoutView>
+    </NotFound>
+</Router>
